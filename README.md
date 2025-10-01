@@ -1,2 +1,2 @@
-# Abdu-s-studio
+# Abdus-studio
 I am kinda new to this but hear me out i am becoming the king of INTERNET i am warning all of you i will become the best and i will never BUT NEVER give up mark my words...
